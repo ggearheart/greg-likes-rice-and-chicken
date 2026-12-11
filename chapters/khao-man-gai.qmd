@@ -1,0 +1,107 @@
+# Khao Man Gai 🇹🇭
+
+::: {.dish-meta}
+**Region:** Thailand — famous in Portland, Oregon  ·  **Family:** Poach & serve (chicken-fat rice)
+**Serves:** 4  ·  **Active time:** 50 minutes  ·  **Total:** 1 hour 15 min
+**Assembly:** 🍚 Chicken over rice — poached chicken sliced over its own stock-cooked rice
+:::
+
+The Thai branch of the great Hainanese chicken-rice family, and the dish that
+turned a one-cart menu into a Portland institution. Silky poached chicken, rice
+cooked in the poaching broth and chicken fat, a bowl of clear soup — and, above
+all, **the sauce**: a fermented-soybean, ginger, garlic, and chili hit that makes
+the whole plate sing.
+
+## The story
+
+*Khao man gai* ("rice–fat–chicken") is Thailand's take on the poached chicken rice
+that [Hainanese migrants](hainanese-chicken-rice.qmd) carried across Southeast
+Asia. In Thailand it's everyday market and street food — a paper plate of sliced
+chicken over glistening rice, a dish of sauce, a cup of broth.
+
+It became *famous* far from Thailand thanks to **Nong's Khao Man Gai** in Portland,
+Oregon. Nong Poonsukwattana moved from Bangkok and, in 2009, started a food cart
+that served essentially one thing — khao man gai — done exactly right. Word spread,
+the cart grew into a beloved Portland mini-chain, and the house sauce became such a
+star that it's bottled and shipped on its own. The lesson of Nong's is the lesson
+of the dish: a few humble components, executed with total care.
+
+Like its Hainanese parent, the magic is in restraint — and in that sauce.
+
+## Ingredients
+
+**Chicken & poaching broth**
+
+- 1 whole chicken, about 1.5 kg (3.3 lb)
+- 1 thumb ginger, smashed; 4 cloves garlic, smashed; 3 cilantro roots or stems
+- 2 tsp salt; ice, for the ice bath
+
+**The rice**
+
+- 300 g (1.5 cups) jasmine rice, rinsed until nearly clear
+- 2 tbsp rendered chicken fat or oil
+- 3 cloves garlic, minced; 1 knob ginger, minced
+- 450 ml (scant 2 cups) reserved poaching broth
+- 1 pandan leaf, knotted (optional); salt
+
+**The sauce (the whole point)**
+
+- 2 tbsp fermented soybean paste (*tao jiao*) — use a **gluten-free** one
+- 1 tbsp **gluten-free tamari** (in place of soy sauce)
+- 2 tbsp grated ginger; 3 cloves garlic, minced
+- 2–4 Thai chilies, minced; 1 tbsp rice vinegar or lime
+- 1 tbsp palm or brown sugar; a little reserved broth to loosen
+
+**To serve:** sliced cucumber, cilantro, a bowl of the clear broth (with a few
+slices of winter melon or daikon if you have them)
+
+::: {.callout-note appearance="simple"}
+**Gluten-free · dairy-free:** naturally dairy-free (the richness is chicken fat).
+For gluten-free, use a **gluten-free fermented soybean paste and tamari** in the
+sauce — that's the only place gluten hides.
+:::
+
+## Method
+
+### Poach the chicken
+
+1. Rub the chicken with the salt and tuck the smashed ginger, garlic, and cilantro
+   roots into the cavity. Lower it, breast-side down, into a pot of gently boiling
+   water enough to submerge it.
+2. Return to the barest simmer, cover, and **turn off the heat**. Rest, covered,
+   45–50 minutes, until the thigh reads 68–70 °C (155–160 °F). Lift into an ice
+   bath for 5 minutes to firm the meat. **Reserve the broth.**
+
+### Cook the rice
+
+3. In a pot, warm the chicken fat and gently fry the minced garlic and ginger until
+   fragrant, about 1 minute (don't brown). Add the drained rice and toast 2 minutes.
+4. Add 450 ml reserved broth, the pandan, and a pinch of salt. Boil, cover, drop to
+   the lowest heat, cook 12–13 minutes, then rest 10 minutes off the heat. Fluff.
+
+### Sauce & serve
+
+5. Stir together all the sauce ingredients, loosening with a spoonful of broth to a
+   scoopable consistency. Taste — it should be salty, funky, gingery, sweet, sour,
+   and hot all at once. Adjust.
+6. Carve or slice the cooled chicken. Plate it over a mound of the rice, with
+   cucumber and cilantro, a small bowl of the warm clear broth to sip, and a
+   generous dish of sauce to spoon over every bite.
+
+## It lives or dies by the sauce
+
+The rice and chicken should be clean and gentle; the **sauce** is where the
+personality lives. Fermented soybean paste (*tao jiao*) is the backbone — funky
+and savory — balanced by fresh ginger and garlic, chili heat, and a sweet-sour
+lift. Make more than you think you need; it keeps for days and you'll put it on
+everything.
+
+## Make it yours
+
+- **Nong's-style simplicity:** lean into the sauce and keep everything else plain —
+  that's the whole philosophy.
+- Serve the chicken warm or at cool room temperature; both are traditional.
+- Save every scrap: the carcass makes the clear soup that rounds out the plate, and
+  the rendered fat is what makes the rice worth eating on its own.
+- Compare it side by side with [Hainanese Chicken Rice](hainanese-chicken-rice.qmd)
+  and [Cơm Gà](com-ga.qmd) to taste how one idea becomes three cuisines.

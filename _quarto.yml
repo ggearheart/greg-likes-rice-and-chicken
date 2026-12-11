@@ -30,6 +30,7 @@ book:
       chapters:
         - chapters/hainanese-chicken-rice.qmd
         - chapters/com-ga.qmd
+        - chapters/khao-man-gai.qmd
         - chapters/oyakodon.qmd
         - chapters/arroz-caldo.qmd
         - chapters/nasi-goreng.qmd

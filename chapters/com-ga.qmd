@@ -99,9 +99,9 @@ crispy fried shallots weren't dusted in wheat flour.
 Cơm gà is one node in a web of related chicken-rice dishes across Southeast Asia —
 all descendants of the same poached-chicken-and-stock-cooked-rice idea:
 
-- **Thailand — *Khao Man Gai*:** the closest to the Hainanese original; poached
-  chicken over rice cooked in stock, served with a punchy fermented-soybean-and-
-  ginger chili sauce.
+- **Thailand — *[Khao Man Gai](khao-man-gai.qmd)*:** the closest to the Hainanese
+  original; poached chicken over rice cooked in stock, served with a punchy
+  fermented-soybean-and-ginger chili sauce. It has its own chapter in this book.
 - **Cambodia — *Bai Moan*:** "chicken rice," often with the rice fried in garlic and
   chicken fat, chicken poached or roasted, and a dipping sauce of lime, pepper, and
   fish sauce.
